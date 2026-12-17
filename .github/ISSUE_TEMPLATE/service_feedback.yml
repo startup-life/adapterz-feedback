@@ -1,0 +1,47 @@
+name: 개선 제안
+description: 불편했던 점과 더 편리하게 이용할 방법을 알려 주세요.
+title: "[화면 ID] "
+type: Feature
+labels: ["제안"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이 글과 첨부파일은 누구나 볼 수 있습니다.** 개인정보, 비밀번호, 인증번호, 초대 링크를 올리지 마세요.
+        계정 확인이 필요하거나 보안 문제라면 [고객센터](mailto:contact@startupcode.kr)로 문의해 주세요.
+
+        제목의 `[화면 ID]`를 실제 ID 또는 화면 이름으로 바꾸고 요약을 적어 주세요.
+        예시 — [메인] 수강 중인 클래스만 모아 보고 싶어요
+  - type: input
+    id: screen
+    attributes:
+      label: 어느 화면인가요?
+      placeholder: 메인 페이지
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 점이 불편했나요?
+      placeholder: 수강 중인 클래스를 찾을 때마다 전체 목록을 훑어봐야 합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 어떻게 바뀌면 좋을까요?
+      placeholder: 수강 중인 클래스만 따로 볼 수 있으면 좋겠습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 화면 캡처 또는 추가 설명
+      description: 화면을 첨부할 때는 이름, 연락처, 수강 정보와 주소창을 가려 주세요.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 제목과 본문, 첨부파일에 개인정보나 로그인 정보가 없는지 확인했습니다.
+          required: true
