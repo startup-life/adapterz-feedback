@@ -1,5 +1,5 @@
 name: 개선 제안
-description: "[메인] 수강 중인 클래스만 모아 보고 싶어요처럼 제목에 한 줄로 적어 주세요."
+description: "제목 예시 — [메인] 수강 중인 클래스만 모아 보고 싶어요"
 type: Feature
 labels: ["제안"]
 body:
